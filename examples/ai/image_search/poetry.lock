@@ -1606,13 +1606,13 @@ zstd = ["zstandard (>=0.18.0)"]
 
 [[package]]
 name = "vecs"
-version = "0.2.4"
+version = "0.2.6"
 description = "pgvector client"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "vecs-0.2.4.tar.gz", hash = "sha256:bc27959bb35cf31cb29e0286ccae6afa07bc7f306bdf0fb5f302e783f124b3ce"},
+    {file = "vecs-0.2.6.tar.gz", hash = "sha256:f3d4a5b8b5ef24779b0958fc805b5efb590415bbc769a12c7e08cd52b5541910"},
 ]
 
 [package.dependencies]
